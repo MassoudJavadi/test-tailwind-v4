@@ -16,6 +16,11 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["development"]
+    "customConditions": ["development"],
+    "paths": {
+      "@my-project/landing-feature-home": [
+        "libs/landing/feature/home/src/index.ts"
+      ]
+    }
   }
 }

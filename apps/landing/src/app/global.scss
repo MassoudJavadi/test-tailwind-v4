@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@source '../../../../libs'
+
+/* Set default font styles using the CSS variable */
+html,
+body {
+  font-family: system-ui, sans-serif;
+}

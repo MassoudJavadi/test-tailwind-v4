@@ -5,6 +5,12 @@
   "references": [
     {
       "path": "./apps/landing"
+    },
+    {
+      "path": "./libs/landing/feature/home"
+    },
+    {
+      "path": "./libs/landing/feature/example"
     }
   ]
 }
