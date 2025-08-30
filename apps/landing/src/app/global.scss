@@ -1,6 +1,6 @@
 @import 'tailwindcss';
 
-@source '../../../../libs'
+@source '../../../../libs/**/*.{js,ts,jsx,tsx,mdx}';
 
 /* Set default font styles using the CSS variable */
 html,
